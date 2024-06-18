@@ -1,8 +1,4 @@
-¡Por supuesto! Aquí tienes la traducción al inglés:
-
----
-
-# Pacman Project
+# Pac-Man Project
 
 ### Project Description
 
@@ -27,7 +23,3 @@ Pac-Man is a real-time multiplayer version of the classic Pac-Man game. In this 
 ### Originality and Added Value
 
 Although the concept of Pacman is well-known, this version introduces a real-time multiplayer component that allows players to collaborate and compete in new ways. The proposal also includes enhancements to gameplay and user experience, such as a balanced role assignment system and an intuitive user interface.
-
----
-
-This section provides a clear and concise overview of the project and the game, helping visitors to the Wiki quickly understand what the Pacman project is about.
