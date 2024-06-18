@@ -1,5 +1,3 @@
-# Pac-man
-
 ## User Stories
 
 ### User Story 1: Registration and Login
