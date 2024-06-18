@@ -1,5 +1,3 @@
-## User Stories
-
 ### User Story 1: Registration and Login
 
 - **As** a player,
