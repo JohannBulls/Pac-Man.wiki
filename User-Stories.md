@@ -30,41 +30,41 @@
 
 ### Power-Ups
 
-**As a player,**
-**I want** to collect power-ups that temporarily boost my abilities,
-**So that** I can have an advantage over my opponents and enhance my gameplay experience.
+- **As a player,**
+- **I want** to collect power-ups that temporarily boost my abilities,
+- **So that** I can have an advantage over my opponents and enhance my gameplay experience.
 
 ### Player Stats
 
-**As a player,**
-**I want** to view my overall statistics and rankings,
-**So that** I can track my progress and compare it with other players.
+- **As a player,**
+- **I want** to view my overall statistics and rankings,
+- **So that** I can track my progress and compare it with other players.
 
 ### Leaderboards
 
-**As a player,**
-**I want** to see a leaderboard with the top players,
-**So that** I can strive to improve my ranking and compete with the best.
+- **As a player,**
+- **I want** to see a leaderboard with the top players,
+- **So that** I can strive to improve my ranking and compete with the best.
 
 ### Lobby System
-**As a player,**
-**I want** to enter a lobby before the game starts,
-**So that** I can see other players and prepare for the game.
+- **As a player,**
+- **I want** to enter a lobby before the game starts,
+- **So that** I can see other players and prepare for the game.
 
 ### Lobby Owner
-**As the owner of a lobby,**
-**I want** to start the game manually or automatically after 60 seconds,
-**So that** the game begins when everyone is ready or after a reasonable wait time.
+- **As the owner of a lobby,**
+- **I want** to start the game manually or automatically after 60 seconds,
+- **So that** the game begins when everyone is ready or after a reasonable wait time.
 
 ### Game Board
-**As a player,**
-**I want** to see a detailed game board layout with power-ups and exits before the game starts,
-**So that** I can understand the maze structure and strategize my moves.
+- **As a player,**
+- **I want** to see a detailed game board layout with power-ups and exits before the game starts,
+- **So that** I can understand the maze structure and strategize my moves.
 
 ### Game Board Player
-**As a player,**
-**I want** to start playing after a 3-second countdown,
-**So that** I have a moment to prepare before the game begins.
+- **As a player,**
+- **I want** to start playing after a 3-second countdown,
+- **So that** I have a moment to prepare before the game begins.
 
 ### Game End
 
