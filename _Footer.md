@@ -12,6 +12,7 @@ Pac-Man is a real-time multiplayer version of the classic Pac-Man game. In this 
 - **Ghosts**: Players controlling the ghosts aim to catch Pacman. There are more ghosts than Pacman to keep the game challenging.
 - **Real-time Multiplayer**: The application allows multiple users to connect and play simultaneously, either as Pacman or as ghosts, in a real-time collaborative environment.
 - **Role Assignment**: Roles of Pacman and ghosts are automatically assigned at the start of each game to ensure a balanced distribution.
+![image](https://github.com/JohannBulls/Pac-Man/assets/40411821/b32dea80-c5e1-4f6f-8831-b6fc518b6b03)
 
 ### Project Features
 
