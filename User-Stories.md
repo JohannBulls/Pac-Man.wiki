@@ -46,6 +46,14 @@
 - **I want** to see a leaderboard with the top players,
 - **So that** I can strive to improve my ranking and compete with the best.
 
+### User Story: Random Map Generation
+
+
+
+- **As a player, ** 
+- **I want** the game map to be generated randomly each time a new game starts,  
+- **So that** each game feels unique and challenging, providing a fresh experience every time I play.
+
 ### Lobby System
 - **As a player,**
 - **I want** to enter a lobby before the game starts,
