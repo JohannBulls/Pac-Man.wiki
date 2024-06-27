@@ -46,7 +46,7 @@
 - **I want** to see a leaderboard with the top players,
 - **So that** I can strive to improve my ranking and compete with the best.
 
-### User Story: Random Map Generation
+### Random Map Generation
 
 
 
